@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Анализ аналогов магистерского исследования</title>
+
+    <style>
+        body {
+            font-family: "Times New Roman", serif;
+            margin: 30px;
+            font-size: 18px;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        p {
+            text-align: justify;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Анализ аналогов магистерского исследования</h1>
+
+<p><b>Лабораторная работа № 6</b></p>
+
+<p><b>Тема магистерской работы:</b>
+Разработка архитектуры и алгоритмов оркестрации
+мультиагентной системы для адаптивной поддержки
+образовательного процесса по программированию.</p>
+
+<p><b>Источники:</b>
+ACL Anthology, Educational Data Mining, arXiv.</p>
+<p>Количество найденных публикаций: 9</p><h2>Результаты сбора информации</h2><hr>
+    <h3>1. Training Turn-by-Turn Verifiers for Dialogue Tutoring Agents: The Curious Case of LLMs as Your Coding Tutors</h3>
+
+    <p><b>Авторы:</b> Jian Wang; Yinpei Dai; Yichi Zhang; Ziqiao Ma; Wenjie Li; Joyce Chai</p>
+
+    <p><b>Аннотация:</b> Intelligent tutoring agents powered by large language models (LLMs) have been increasingly explored to deliver personalized knowledge in areas such as language learning and science education. However, their capabilities in guiding users to solve complex real-world tasks remain underexplored. To address this limitation, in this work, we focus on coding tutoring, a challenging problem that requires tutors to proactively guide students towards completing predefined coding tasks. We propose a novel agent workflow, Trace-and-Verify (TRAVER), which combines knowledge tracing to estimate a student’s knowledge state and turn-by-turn verification to ensure effective guidance toward task completion. We introduce DICT, an automatic evaluation protocol that assesses tutor agents using controlled student simulation and code generation tests. Extensive experiments reveal the challenges of coding tutoring and demonstrate that TRAVER achieves a significantly higher success rate. Although we use code tutoring as an example in this paper, our approach can be extended beyond coding, providing valuable insights into advancing tutoring agents for human task learning.</p>
+
+    <p><b>Источник:</b> ACL Anthology</p>
+
+    <p><b>Объём текста:</b> 80988 символов</p>
+
+    <p>
+        <a href="https://aclanthology.org/2025.findings-acl.642/" target="_blank">
+            Перейти к статье
+        </a>
+    </p>
+
+    <hr>
+    
+    <h3>2. IntelliCode: A Multi-Agent LLM Tutoring System with Centralized Learner Modeling</h3>
+
+    <p><b>Авторы:</b> Jones David; Shreya Ghosh</p>
+
+    <p><b>Аннотация:</b> LLM-based tutors are typically single-turn assistants that lack persistent representations of learner knowledge, making it difficult to provide principled, transparent, and long-term pedagogical support. We introduce IntelliCode, a multi-agent LLM tutoring system built around a centralized, versioned learner state that integrates mastery estimates, misconceptions, review schedules, and engagement signals. A StateGraph Orchestrator coordinates six specialized agents: skill assessment, learner profiling, graduated hinting, curriculum selection, spaced repetition, and engagement monitoring, each operating as a pure transformation over the shared state under a single-writer policy. This architecture enables auditable mastery updates, proficiency-aware hints, dependency-aware curriculum adaptation, and safety-aligned prompting.The demo showcases an end-to-end tutoring workflow: a learner attempts a DSA problem, receives a conceptual hint when stuck, submits a corrected solution, and immediately sees mastery updates and a personalized review interval. We report validation results with simulated learners, showing stable state updates, improved task success with graduated hints, and diverse curriculum coverage. IntelliCode demonstrates how persistent learner modeling, orchestrated multi-agent reasoning, and principled instructional design can be combined to produce transparent and reliable LLM-driven tutoring.</p>
+
+    <p><b>Источник:</b> ACL Anthology</p>
+
+    <p><b>Объём текста:</b> 34734 символов</p>
+
+    <p>
+        <a href="https://aclanthology.org/2026.eacl-demo.10/" target="_blank">
+            Перейти к статье
+        </a>
+    </p>
+
+    <hr>
+    
+    <h3>3. A Survey of LLM-Based Applications in Programming Education: Balancing Automation and Human Oversight</h3>
+
+    <p><b>Авторы:</b> Griffin Pitts; Anurata Prabha Hridi; Arun Balajiee Lekshmi Narayanan</p>
+
+    <p><b>Аннотация:</b> Novice programmers benefit from timely, personalized support that addresses individual learning gaps, yet the availability of instructors and teaching assistants is inherently limited. Large language models (LLMs) present opportunities to scale such support, though their effectiveness depends on how well technical capabilities are aligned with pedagogical goals. This survey synthesizes recent work on LLM applications in programming education across three focal areas: formative code feedback, assessment, and knowledge modeling. We identify recurring design patterns in how these tools are applied and find that interventions are most effective when educator expertise complements model output through human-in-the-loop oversight, scaffolding, and evaluation. Fully automated approaches are often constrained in capturing the pedagogical nuances of programming education, although human-in-the-loop designs and course-specific adaptation offer promising directions for future improvement. Future research should focus on improving transparency, strengthening alignment with pedagogy, and developing systems that flexibly adapt to the needs of varied learning contexts.</p>
+
+    <p><b>Источник:</b> ACL Anthology</p>
+
+    <p><b>Объём текста:</b> 37211 символов</p>
+
+    <p>
+        <a href="https://aclanthology.org/2025.hcinlp-1.21/" target="_blank">
+            Перейти к статье
+        </a>
+    </p>
+
+    <hr>
+    
+    <h3>4. A Psychometric Framework for Context-Conditional Evaluation of LLM Tutoring in Programming Education</h3>
+
+    <p><b>Авторы:</b> Shin, Jinnie; Li, Zhe; Aguinalde, Pauline; Castro, Laura Cruz</p>
+
+    <p><b>Аннотация:</b> LLM-based chatbots are increasingly used as on-demand tutors in computer science education, yet evaluating pedagogical effectiveness remains difficult because rubric scoring is costly and raw aggregates confound response quality with rater severity, criterion difficulty, and student-query context. We propose a Bayesian explanatory many-facet Rasch model (MFRM) that places rubric-criterion endorsements on a common logit scale and decomposes ratings into latent response quality, criterion difficulty, and rater severity, while incorporating query-level covariates as criterion-specific effects. Applied to 249 CodeHelp exchanges from a large undergraduate C++ course, double-coded by two experts on mistake identification, mistake location, guidance, accuracy of guidance, and correctness of next steps, the model indicates minimal systematic rater differences and pronounced criterion-difficulty gaps. Diagnosis criteria are the most difficult to satisfy, whereas accuracy and next-step criteria are the easiest. Input sufficiency yields modest, criterion-dependent shifts in endorsement probability, and topic patterns are explored descriptively, underscoring that observed tutoring quality depends on what students provide and the type of help they request.</p>
+
+    <p><b>Источник:</b> Educational Data Mining</p>
+
+    <p><b>Объём текста:</b> 81031 символов</p>
+
+    <p>
+        <a href="https://educationaldatamining.org/edm2026/proceedings/2026.EDM.full-papers.41/index.html" target="_blank">
+            Перейти к статье
+        </a>
+    </p>
+
+    <hr>
+    
+    <h3>5. Generating Feedback-Ladders for Logical Errors in Programming using Large Language Models</h3>
+
+    <p><b>Авторы:</b> Heickal, Hasnain; Lan, Andrew</p>
+
+    <p><b>Аннотация:</b> In feedback generation for logical errors in programming assignments, large language model (LLM)-based methods have shown great promise. These methods ask the LLM to generate feedback given the problem statement and a student’s (buggy) submission and have several issues. First, the generated feedback is often too direct in revealing the error in the submission and thus diminishes valuable learning opportunities for the students. Second, they do not consider the student’s learning context, i.e., their previous submissions, current knowledge, etc. Third, they are not layered since existing methods use a single, shared prompt for all student submissions. In this paper, we explore using LLMs to generate a “feedback-ladder”, i.e., multiple levels of feedback for the same problem-submission pair. We evaluate the quality of the generated feedback-ladder via a user study with students, educators, and researchers. We have observed diminishing effectiveness for higher-level feedback and higher-scoring submissions overall in the study. In practice, our method enables teachers to select an appropriate level of feedback to show to a student based on their personal learning context, or in a progressive manner to go more detailed if a higher-level feedback fails to correct the student’s error. 1</p>
+
+    <p><b>Источник:</b> Educational Data Mining</p>
+
+    <p><b>Объём текста:</b> 24982 символов</p>
+
+    <p>
+        <a href="https://educationaldatamining.org/edm2024/proceedings/2024.EDM-posters.114/index.html" target="_blank">
+            Перейти к статье
+        </a>
+    </p>
+
+    <hr>
+    
+    <h3>6. Humanizing Automated Programming Feedback: Fine-Tuning Generative Models with Student-Written Feedback</h3>
+
+    <p><b>Авторы:</b> Pădurean, Victor-Alexandru; Phung, Tung; Kotalwar, Nachiket; Liut, Michael; Leinonen, Juho; Denny, Paul; Singla, Adish</p>
+
+    <p><b>Аннотация:</b> The growing need for automated and personalized feedback in programming education has led to recent interest in leveraging generative AI for feedback generation. However, current approaches tend to rely on prompt engineering techniques in which predefined prompts guide the AI to generate feedback. This can result in rigid and constrained responses that fail to accommodate the diverse needs of students and do not reflect the style of human-written feedback from tutors or peers. In this study, we explore learnersourcing as a means to fine-tune language models for generating feedback that is more similar to that written by humans, particularly peer students. Specifically, we asked students to act in the flipped role of a tutor and write feedback on programs containing bugs. We collected approximately \(1,900\) instances of student-written feedback on multiple programming problems and buggy programs. To establish a baseline for comparison, we analyzed a sample of \(300\) instances based on correctness, length, and how the bugs are described. Using this data, we fine-tuned open-access generative models, specifically Llama3 and Phi3. Our findings indicate that fine-tuning models on learnersourced data not only produces feedback that better matches the style of feedback written by students, but also improves accuracy compared to feedback generated through prompt engineering alone, even though some student-written feedback is incorrect. This surprising finding highlights the potential of student-centered fine-tuning to improve automated feedback systems in programming education.</p>
+
+    <p><b>Источник:</b> Educational Data Mining</p>
+
+    <p><b>Объём текста:</b> 43356 символов</p>
+
+    <p>
+        <a href="https://educationaldatamining.org/EDM2025/proceedings/2025.EDM.short-papers.35/index.html" target="_blank">
+            Перейти к статье
+        </a>
+    </p>
+
+    <hr>
+    
+    <h3>7. CodeEdu: A Multi-Agent Collaborative Platform for Personalized Coding Education</h3>
+
+    <p><b>Авторы:</b> Zhao, Jianing; Gao, Peng; Cao, Jiannong; Wen, Zhiyuan; Chen, Chen; Yin, Jianing; Yang, Ruosong; Yuan, Bo</p>
+
+    <p><b>Аннотация:</b> Large Language Models (LLMs) have demonstrated considerable potential in improving coding education by providing support for code writing, explanation, and debugging. However, existing LLM-based approaches generally fail to assess students&#x27; abilities, design learning plans, provide personalized material aligned with individual learning goals, and enable interactive learning. Current work mostly uses single LLM agents, which limits their ability to understand complex code repositories and schedule step-by-step tutoring. Recent research has shown that multi-agent LLMs can collaborate to solve complicated problems in various domains like software engineering, but their potential in the field of education remains unexplored. In this work, we introduce CodeEdu, an innovative multi-agent collaborative platform that combines LLMs with tool use to provide proactive and personalized education in coding. Unlike static pipelines, CodeEdu dynamically allocates agents and tasks to meet student needs. Various agents in CodeEdu undertake certain functions specifically, including task planning, personalized material generation, real-time QA, step-by-step tutoring, code execution, debugging, and learning report generation, facilitated with extensive external tools to improve task efficiency. Automated evaluations reveal that CodeEdu substantially enhances students&#x27; coding performance.</p>
+
+    <p><b>Источник:</b> arXiv</p>
+
+    <p><b>Объём текста:</b> 19018 символов</p>
+
+    <p>
+        <a href="https://arxiv.org/abs/2507.13814" target="_blank">
+            Перейти к статье
+        </a>
+    </p>
+
+    <hr>
+    
+    <h3>8. CoderAgent: Simulating Student Behavior for Personalized Programming Learning with Large Language Models</h3>
+
+    <p><b>Авторы:</b> Zhan, Yi; Liu, Qi; Gao, Weibo; Zhang, Zheng; Wang, Tianfu; Shen, Shuanghong; Lu, Junyu; Huang, Zhenya</p>
+
+    <p><b>Аннотация:</b> Personalized programming tutoring, such as exercise recommendation, can enhance learners&#x27; efficiency, motivation, and outcomes, which is increasingly important in modern digital education. However, the lack of sufficient and high-quality programming data, combined with the mismatch between offline evaluation and real-world learning, hinders the practical deployment of such systems. To address this challenge, many approaches attempt to simulate learner practice data, yet they often overlook the fine-grained, iterative nature of programming learning, resulting in a lack of interpretability and granularity. To fill this gap, we propose a LLM-based agent, CoderAgent, to simulate students&#x27; programming processes in a fine-grained manner without relying on real data. Specifically, we equip each human learner with an intelligent agent, the core of which lies in capturing the cognitive states of the human programming practice process. Inspired by ACT-R, a cognitive architecture framework, we design the structure of CoderAgent to align with human cognitive architecture by focusing on the mastery of programming knowledge and the application of coding ability. Recognizing the inherent patterns in multi-layered cognitive reasoning, we introduce the Programming Tree of Thought (PTOT), which breaks down the process into four steps: why, how, where, and what. This approach enables a detailed analysis of iterative problem-solving strategies. Finally, experimental evaluations on real-world datasets demonstrate that CoderAgent provides interpretable insights into learning trajectories and achieves accurate simulations, paving the way for personalized programming education.</p>
+
+    <p><b>Источник:</b> arXiv</p>
+
+    <p><b>Объём текста:</b> 50727 символов</p>
+
+    <p>
+        <a href="https://arxiv.org/abs/2505.20642" target="_blank">
+            Перейти к статье
+        </a>
+    </p>
+
+    <hr>
+    
+    <h3>9. LeafTutor: An AI Agent for Programming Assignment Tutoring</h3>
+
+    <p><b>Авторы:</b> Bochard, Madison; Conser, Tim; Duran, Alyssa; Martull, Lazaro; Tian, Pu; Wu, Yalong</p>
+
+    <p><b>Аннотация:</b> High enrollment in STEM-related degree programs has created increasing demand for scalable tutoring support, as universities experience a shortage of qualified instructors and teaching assistants (TAs). To address this challenge, LeafTutor, an AI tutoring agent powered by large language models (LLMs), was developed to provide step-by-step guidance for students. LeafTutor was evaluated through real programming assignments. The results indicate that the system can deliver step-by-step programming guidance comparable to human tutors. This work demonstrates the potential of LLM-driven tutoring solutions to enhance and personalize learning in STEM education. If any reader is interested in collaboration with our team to improve or test LeafTutor, please contact Pu Tian ( this http URL @stockton.edu) or Yalong Wu (wuy@uhcl.edu).</p>
+
+    <p><b>Источник:</b> arXiv</p>
+
+    <p><b>Объём текста:</b> 18722 символов</p>
+
+    <p>
+        <a href="https://arxiv.org/abs/2601.02375" target="_blank">
+            Перейти к статье
+        </a>
+    </p>
+
+    <hr>
+    
+</body>
+</html>
